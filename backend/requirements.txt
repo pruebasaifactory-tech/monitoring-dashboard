@@ -1,0 +1,18 @@
+# Core ASGI framework
+fastapi==0.110.0
+# ASGI server for local development and production-ready containers
+uvicorn[standard]==0.27.1
+# ORM and database toolkit
+SQLAlchemy==2.0.28
+# PostgreSQL driver
+psycopg2==2.9.9
+# Data validation is covered by Pydantic but FastAPI already pins it; kept for clarity
+pydantic==2.6.4
+# Telegram bot interactions
+python-telegram-bot==20.8
+# JWT + crypto helpers
+python-jose[cryptography]==3.3.0
+# Environment management and security utilities
+python-dotenv==1.0.1
+# Timezone-safe date handling
+pytz==2024.1
